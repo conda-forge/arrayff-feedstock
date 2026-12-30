@@ -1,5 +1,5 @@
 context:
-  version: "0.4.2"
+  version: "0.4.3"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/LiuGaoyong/ArrayFF/releases/download/v${{ version }}/arrayff-${{ version }}.tar.gz
-  sha256: f5b435fddb4d98ca1fbe72254cdf9d9ebb8888fa96b3f1a6a5d973cb56713467
+  sha256: 7ddbaa50dd0c857e0487902a0a2a6a9f97b5d4ea35485326dfaf4f442ebfa153
 
 build:
   noarch: python
